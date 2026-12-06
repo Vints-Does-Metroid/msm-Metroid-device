@@ -2,6 +2,7 @@
 
 # Camera
 system_ext/etc/permissions/privapp-permissions-NTCamera.xml
+system_ext/lib64/libofflineproc_jni.so
 system_ext/priv-app/NTCamera/NTCamera.apk
 
 # DPM
