@@ -9,7 +9,6 @@ from extract_utils.main import ExtractUtils, ExtractUtilsModule
 
 namespace_imports = [
     'device/nothing/Metroid',
-    'vendor/qcom/opensource/commonsys-intf/display',
 ]
 
 module = ExtractUtilsModule(
