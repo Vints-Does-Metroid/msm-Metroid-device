@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Afnaan Shifau
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="hac_enabled">true</bool>
+</resources>

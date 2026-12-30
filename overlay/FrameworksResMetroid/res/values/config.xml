@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Afnaan Shifau
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <integer-array name="config_ambientBrighteningThresholds">
+        <item>10000</item>
+        <item>5000</item>
+        <item>4333</item>
+        <item>3666</item>
+        <item>3000</item>
+        <item>2760</item>
+        <item>2520</item>
+        <item>2280</item>
+        <item>2040</item>
+        <item>1800</item>
+        <item>800</item>
+        <item>527</item>
+        <item>500</item>
+        <item>400</item>
+        <item>248</item>
+        <item>100</item>
+    </integer-array>
+    <integer-array name="config_ambientDarkeningThresholds">
+        <item>853</item>
+        <item>700</item>
+        <item>683</item>
+        <item>666</item>
+        <item>650</item>
+        <item>640</item>
+        <item>630</item>
+        <item>620</item>
+        <item>610</item>
+        <item>600</item>
+        <item>500</item>
+        <item>500</item>
+        <item>440</item>
+        <item>385</item>
+        <item>311</item>
+        <item>200</item>
+    </integer-array>
+    <integer-array name="config_ambientThresholdLevels">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>20</item>
+        <item>30</item>
+        <item>40</item>
+        <item>50</item>
+        <item>60</item>
+    </integer-array>
+    <integer name="config_autoBrightnessBrighteningLightDebounce">1000</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">2000</integer>
+    <integer-array name="config_autoBrightnessLcdBacklightValues">
+        <item>10</item>
+        <item>20</item>
+        <item>40</item>
+        <item>70</item>
+        <item>110</item>
+        <item>160</item>
+        <item>200</item>
+        <item>255</item>
+    </integer-array>
+    <integer-array name="config_autoBrightnessLevels">
+        <item>10</item>
+        <item>30</item>
+        <item>60</item>
+        <item>100</item>
+        <item>150</item>
+        <item>210</item>
+        <item>255</item>
+    </integer-array>
+    <integer name="config_autoBrightnessShortTermModelTimeout">120000</integer>
+    <bool name="config_automatic_brightness_available">true</bool>
+    <integer-array name="config_availableColorModes">
+        <item>0</item>
+        <item>1</item>
+        <item>3</item>
+        <item>256</item>
+        <item>257</item>
+        <item>258</item>
+        <item>259</item>
+        <item>260</item>
+        <item>261</item>
+        <item>262</item>
+        <item>263</item>
+        <item>264</item>
+        <item>265</item>
+    </integer-array>
+    <bool name="config_camera_sound_forced">false</bool>
+    <bool name="config_carrier_volte_available">true</bool>
+    <integer name="config_defaultPeakRefreshRate">240</integer>
+    <integer name="config_defaultRefreshRate">0</integer>
+    <integer name="config_default_cellular_usage_setting">-1</integer>
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_device_wfc_ims_available">true</bool>
+    <bool name="config_displayWhiteBalanceAvailable">true</bool>
+    <integer name="config_displayWhiteBalanceColorTemperatureDefault">6500</integer>
+    <integer name="config_displayWhiteBalanceColorTemperatureMax">7400</integer>
+    <integer name="config_displayWhiteBalanceColorTemperatureMin">4300</integer>
+    <bool name="config_displayWhiteBalanceEnabledDefault">true</bool>
+    <integer name="config_displayWhiteBalanceTransitionTimeDecrease">3000</integer>
+    <integer name="config_displayWhiteBalanceTransitionTimeIncrease">3000</integer>
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <bool name="config_dozeAlwaysOnEnabled">false</bool>
+    <string name="config_dozeComponent">com.android.systemui/com.android.systemui.doze.DozeService</string>
+    <bool name="config_dozePulsePickup">true</bool>
+    <string name="config_dozeTapSensorType">com.google.sensor.single_touch</string>
+    <bool name="config_enableBurnInProtection">true</bool>
+    <bool name="config_enableMultiUserUI">true</bool>
+    <bool name="config_faceAuthDismissesKeyguard">false</bool>
+    <integer name="config_faceMaxTemplatesPerUser">2</integer>
+    <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+    <bool name="config_hotswapCapable">true</bool>
+    <string name="config_mainBuiltInDisplayCutout">M630.5,50.1c-19.5,0 -35.3,15.8 -35.3,35.3s15.8,35.3 35.3,35.3 35.3,-15.8 35.3,-35.3 -15.8,-35.3 -35.3,-35.3ZM630.5,110.4c-13.8,0 -24.9,-11.1 -24.9,-24.9s11.1,-24.9 24.9,-24.9 24.9,11.1 24.9,24.9 -11.1,24.9 -24.9,24.9Z @left</string>
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation">M577, 0.0 h 106.0 v 162 h -106.0 Z @left</string>
+    <string name="config_mainDisplayShape">M1113.2,2800.5h6.7c8.4,-0.1 17.4,-0.2 26.2,-1 10.4,-0.9 20.2,-2.8 29,-5.4 9.4,-2.8 18.3,-6.7 26.5,-11.6 8.4,-5 16.2,-11 23.1,-18 6.9,-6.9 12.9,-14.7 17.9,-23.1 4.9,-8.2 8.8,-17.1 11.6,-26.5 2.7,-8.8 4.5,-18.6 5.4,-29 0.8,-9 0.9,-18.2 1,-26.8V141.1c-0,-7.9 -0.2,-17.3 -1,-26.1 -0.9,-10.4 -2.8,-20.2 -5.4,-29 -2.8,-9.3 -6.7,-18.2 -11.6,-26.5 -5,-8.4 -11,-16.2 -17.9,-23.1 -6.9,-6.9 -14.7,-13 -23.1,-17.9 -8.2,-4.9 -17.1,-8.8 -26.5,-11.6 -8.8,-2.7 -18.6,-4.5 -29,-5.4 -9.1,-0.8 -18.3,-1 -26.8,-1H141c-7.9,0 -17.2,0.2 -26.1,1 -10.4,0.9 -20.2,2.8 -29,5.4 -9.3,2.8 -18.2,6.7 -26.4,11.6 -8.4,5 -16.2,11 -23.1,18 -6.9,6.9 -12.9,14.7 -17.9,23.1 -4.9,8.2 -8.8,17.1 -11.6,26.5 -2.7,8.8 -4.5,18.6 -5.4,29 -0.8,8.6 -0.9,17.3 -1,24.7l-0,5.5v2514.9c0.1,7.9 0.2,17.2 1,26.1 0.9,10.4 2.8,20.2 5.4,29 2.8,9.3 6.7,18.2 11.6,26.4 5,8.4 11,16.2 18,23.1 6.9,6.9 14.7,13 23.1,17.9 8.2,4.9 17.1,8.8 26.4,11.6 8.8,2.7 18.6,4.5 29,5.4 8.7,0.8 17.8,0.9 24.7,1l973.6,0Z @left</string>
+    <string-array name="config_mobile_tcp_buffers">
+        <item>5gnr:2097152,6291456,16777216,512000,2097152,8388608</item>
+        <item>lte:2097152,4194304,8388608,262144,524288,1048576</item>
+        <item>lte_ca:4096,6291456,12582912,4096,1048576,4194304</item>
+        <item>umts:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hspa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hsupa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hsdpa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hspap:4094,87380,1220608,4096,16384,1220608</item>
+        <item>edge:4093,26280,35040,4096,16384,35040</item>
+        <item>gprs:4092,8760,11680,4096,8760,11680</item>
+        <item>evdo:4094,87380,524288,4096,16384,262144</item>
+    </string-array>
+    <integer name="config_multiuserMaximumUsers">4</integer>
+    <integer name="config_nightDisplayColorTemperatureDefault">2700</integer>
+    <integer name="config_nightDisplayColorTemperatureMax">4280</integer>
+    <integer name="config_nightDisplayColorTemperatureMin">2500</integer>
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">false</bool>
+    <integer name="config_reduceBrightColorsStrengthDefault">25</integer>
+    <integer name="config_reduceBrightColorsStrengthMax">60</integer>
+    <integer name="config_reduceBrightColorsStrengthMin">25</integer>
+    <dimen name="config_screenBrightnessDimFloat">0.05</dimen>
+    <integer name="config_screenBrightnessDoze">17</integer>
+    <dimen name="config_screenBrightnessDozeFloat">0.05</dimen>
+    <dimen name="config_screenBrightnessSettingDefaultFloat">0.4</dimen>
+    <dimen name="config_screenBrightnessSettingMaximumFloat">1.0</dimen>
+    <dimen name="config_screenBrightnessSettingMinimumFloat">0.0</dimen>
+    <bool name="config_setColorTransformAccelerated">true</bool>
+    <bool name="config_showNavigationBar">true</bool>
+    <integer name="config_shutdownBatteryTemperature">600</integer>
+    <bool name="config_sms_decode_gsm_8bit_data">true</bool>
+    <bool name="config_speed_up_audio_on_mt_calls">true</bool>
+    <bool name="config_stkNoAlphaUsrCnf">false</bool>
+    <bool name="config_supportAudioSourceUnprocessed">true</bool>
+    <bool name="config_supportLongPressPowerWhenNonInteractive">true</bool>
+    <bool name="config_switch_phone_on_voice_reg_state_change">false</bool>
+    <bool name="config_telephony5gNonStandalone">true</bool>
+    <bool name="config_telephony5gStandalone">true</bool>
+    <string-array name="config_telephonyEuiccDeviceCapabilities">
+        <item>gsm,9</item>
+        <item>utran,9</item>
+        <item>eutran,16</item>
+        <item>crl,2.5</item>
+    </string-array>
+    <string-array name="config_tether_bluetooth_regexs">
+        <item>bnep\\d</item>
+        <item>bt-pan</item>
+    </string-array>
+    <string-array name="config_tether_dhcp_range">
+        <item>192.168.42.2</item>
+        <item>192.168.42.254</item>
+        <item>192.168.43.2</item>
+        <item>192.168.43.254</item>
+        <item>192.168.44.2</item>
+        <item>192.168.44.254</item>
+        <item>192.168.45.2</item>
+        <item>192.168.45.254</item>
+        <item>192.168.46.2</item>
+        <item>192.168.46.254</item>
+        <item>192.168.47.2</item>
+        <item>192.168.47.254</item>
+        <item>192.168.48.2</item>
+        <item>192.168.48.254</item>
+        <item>192.168.49.2</item>
+        <item>192.168.49.254</item>
+        <item>192.168.50.2</item>
+        <item>192.168.50.254</item>
+        <item>192.168.51.2</item>
+        <item>192.168.51.254</item>
+    </string-array>
+    <integer-array name="config_tether_upstream_types">
+        <item>0</item>
+        <item>1</item>
+        <item>5</item>
+        <item>7</item>
+    </integer-array>
+    <string-array name="config_tether_usb_regexs">
+        <item>usb\\d</item>
+        <item>rndis\\d</item>
+    </string-array>
+    <string-array name="config_tether_wifi_regexs">
+        <item>softap0</item>
+        <item>wlan0</item>
+    </string-array>
+    <string-array name="config_udfps_enroll_stage_thresholds">
+        <item>0.25</item>
+        <item>0.5</item>
+        <item>0.55</item>
+    </string-array>
+    <bool name="config_unplugTurnsOnScreen">true</bool>
+    <bool name="config_voice_data_sms_auto_fallback">true</bool>
+    <bool name="config_wifiDisplaySupportsProtectedBuffers">true</bool>
+    <bool name="config_zramWriteback">true</bool>
+    <integer name="device_idle_idle_after_inactive_to_ms">15000</integer>
+    <integer name="device_idle_idle_to_ms">3600000</integer>
+    <integer name="device_idle_inactive_to_ms">15000</integer>
+    <bool name="device_idle_light_idle_increase_linearly">false</bool>
+    <integer name="device_idle_light_max_idle_to_ms">900000</integer>
+    <integer name="device_idle_locating_to_ms">15000</integer>
+    <integer name="device_idle_motion_inactive_to_ms">30000</integer>
+    <integer name="device_idle_sensing_to_ms">15000</integer>
+    <dimen name="rounded_corner_radius">115.0px</dimen>
+    <bool name="skip_restoring_network_selection">true</bool>
+    <dimen name="status_bar_height">162.0px</dimen>
+    <dimen name="status_bar_height_default">162.0px</dimen>
+    <dimen name="status_bar_height_landscape">36.0dp</dimen>
+    <dimen name="status_bar_height_portrait">162.0px</dimen>
+</resources>
