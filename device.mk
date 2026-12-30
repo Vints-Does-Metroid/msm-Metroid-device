@@ -41,6 +41,9 @@ PRODUCT_PACKAGES += \
     SystemUIResMetroid \
     TelephonyResMetroid
 
+# Garbage collector, same as stock
+PRODUCT_ENABLE_UFFD_GC := true
+
 # Partitions
 PRODUCT_BUILD_SUPER_PARTITION := false
 PRODUCT_USE_DYNAMIC_PARTITIONS := true

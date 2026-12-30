@@ -52,6 +52,5 @@ persist.wm.extensions.enabled=true
 ro.af.client_heap_size_kbyte=7168
 ro.com.android.dataroaming=false
 ro.com.android.prov_mobiledata=true
-ro.dalvik.vm.enable_uffd_gc=true
 ro.support_one_handed_mode=true
 traced.relay_producer_port=vsock://-1:2010
