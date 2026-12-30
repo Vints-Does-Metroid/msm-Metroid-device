@@ -45,15 +45,25 @@ PRODUCT_PACKAGES += \
 PRODUCT_BUILD_SUPER_PARTITION := false
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Qualcomm system services built from source
+PRODUCT_PACKAGES += \
+    libdisplayconfig.system.qti \
+    qspa_default.rc \
+    qspa_system.rc \
+    vendor.display.config@2.0
+
 # Recovery
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti.recovery \
     android.hardware.fastboot-service.example_recovery \
-    android.hardware.health-service.qti_recovery \
+    android.hardware.health-service.example_recovery \
     fastbootd
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/init.recovery.qcom.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.qcom.rc
+
+# Recovery, slot switching talks to UFS through the bsg interface
+$(call soong_config_set,ufsbsg,ufsframework,bsg)
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
