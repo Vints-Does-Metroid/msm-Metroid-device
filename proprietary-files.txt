@@ -21,8 +21,6 @@ system_ext/lib64/vendor.qti.hardware.dpmservice@1.0.so
 system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk
 
 # Dependencies
-system_ext/lib64/libdisplayconfig.system.qti.so
-system_ext/lib64/vendor.display.config@2.0.so
 system_ext/lib64/vendor.qti.hardware.display.config-V16-ndk.so
 
 # Diag
@@ -91,10 +89,6 @@ system_ext/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so
 
 # QMI
 system/etc/sysconfig/qti_whitelist.xml
-
-# QSPA
-system_ext/etc/init/qspa_system.rc
-system_ext/etc/qspa/qspa_default.rc
 
 # RIL
 product/app/uimgbaservice/uimgbaservice.apk
