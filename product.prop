@@ -1,0 +1,57 @@
+# Audio
+aaudio.hw_burst_min_usec=2000
+aaudio.mmap_exclusive_policy=2
+aaudio.mmap_policy=2
+af.fast_track_multiplier=1
+audio.deep_buffer.media=true
+audio.offload.min.duration.secs=30
+audio.offload.video=true
+audio.sys.mute.latency.factor=2
+audio.sys.noisy.broadcast.delay=500
+audio.sys.offload.pstimeout.secs=3
+audio.sys.routing.latency=0
+audio.timecheck.timeout_duration_ms=8000
+media.recorder.show_manufacturer_and_model=true
+media.stagefright.audio.deep=false
+ro.audio.monitorRotation=true
+
+# Bluetooth
+bluetooth.device_id.vendor_id=0x001D
+bluetooth.profile.a2dp.source.enabled=true
+bluetooth.profile.avrcp.controller.enabled=true
+bluetooth.profile.avrcp.target.enabled=true
+bluetooth.profile.bas.client.enabled=true
+bluetooth.profile.gatt.enabled=true
+bluetooth.profile.hfp.ag.enabled=true
+bluetooth.profile.hid.device.enabled=true
+bluetooth.profile.hid.host.enabled=true
+bluetooth.profile.map.server.enabled=true
+bluetooth.profile.opp.enabled=true
+bluetooth.profile.pbap.server.enabled=true
+
+# Camera
+ro.camerax.extensions.enabled=true
+
+# Radio
+masterclear.allow_retain_esim_profiles_after_fdr=true
+persist.sys.radiologfs.rotate_kbytes=6000
+persist.sys.radiologfs.size=2
+
+# System
+persist.service.uploadlog.enable=1
+persist.sys.apklogfs.rotate_kbytes=20000
+persist.sys.apklogfs.size=5
+persist.sys.eventlogfs.rotate_kbytes=2000
+persist.sys.eventlogfs.size=2
+persist.sys.kmsglogfs.rotate_kbytes=6000
+persist.sys.kmsglogfs.size=2
+persist.sys.minidump.update.category=0
+persist.sys.minidump.upload_allow=true
+persist.sys.sltntc.enable=1
+persist.wm.extensions.enabled=true
+ro.af.client_heap_size_kbyte=7168
+ro.com.android.dataroaming=false
+ro.com.android.prov_mobiledata=true
+ro.dalvik.vm.enable_uffd_gc=true
+ro.support_one_handed_mode=true
+traced.relay_producer_port=vsock://-1:2010
