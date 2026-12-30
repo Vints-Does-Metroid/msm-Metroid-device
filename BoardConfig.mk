@@ -153,6 +153,7 @@ TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 # The Qualcomm vendor rules below only end up in recovery.
 TARGET_USES_PREBUILT_VENDOR_SEPOLICY := true
 include device/qcom/sepolicy_vndr/sm8750/SEPolicy.mk
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Verified Boot, chained like stock
 BOARD_AVB_ENABLE := true

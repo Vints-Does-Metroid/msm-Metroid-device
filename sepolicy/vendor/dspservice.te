@@ -1,0 +1,4 @@
+# Qualcomm lets isolated_compute_app use the DSP service, and the platform's
+# policy test wants every such service labelled. The stock vendor policy is
+# what ships, so this only reaches recovery and that test.
+typeattribute vendor_hal_dspmanager_aidlservice isolated_compute_allowed_service;
