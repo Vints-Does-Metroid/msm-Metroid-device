@@ -4,4 +4,5 @@
 #
 
 PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/halftone_Metroid.mk \
     $(LOCAL_DIR)/lineage_Metroid.mk
