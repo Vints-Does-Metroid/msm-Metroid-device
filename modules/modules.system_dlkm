@@ -1,5 +1,6 @@
 6lowpan.ko
 8021q.ko
+netfs.ko
 9pnet.ko
 9pnet_fd.ko
 aqc111.ko
@@ -21,12 +22,14 @@ cdc_eem.ko
 cdc_ether.ko
 cdc_ncm.ko
 clk-gate_test.ko
+clk_kunit_helpers.ko
 clk-test.ko
 dev_addr_lists_test.ko
 ext4-inode-test.ko
 fat_test.ko
 ftdi_sio.ko
 gzvm.ko
+pwrseq-core.ko
 hci_uart.ko
 hid-uclogic-test.ko
 hidp.ko
@@ -76,6 +79,7 @@ slhc.ko
 soc-topology-test.ko
 soc-utils-test.ko
 time_test.ko
+tipc_diag.ko
 tipc.ko
 tls.ko
 usbmon.ko

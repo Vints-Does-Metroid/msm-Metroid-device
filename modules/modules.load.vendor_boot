@@ -10,6 +10,7 @@ phy-qcom-ufs-qrbtc-sdm845.ko
 pinctrl-msm.ko
 pinctrl-tuna.ko
 pinctrl-sun.ko
+icc-clk.ko
 clk-qcom.ko
 clk-dummy.ko
 gdsc-regulator.ko
@@ -70,6 +71,7 @@ iommu-logger.ko
 qti-regmap-debugfs.ko
 zram.ko
 qcom-spmi-pmic.ko
+deferred-free-helper.ko
 qcom_dma_heaps.ko
 sg.ko
 spmi-pmic-arb.ko

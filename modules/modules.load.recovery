@@ -10,6 +10,7 @@ phy-qcom-ufs-qrbtc-sdm845.ko
 pinctrl-msm.ko
 pinctrl-tuna.ko
 pinctrl-sun.ko
+icc-clk.ko
 clk-qcom.ko
 clk-dummy.ko
 gdsc-regulator.ko
@@ -70,6 +71,7 @@ iommu-logger.ko
 qti-regmap-debugfs.ko
 zram.ko
 qcom-spmi-pmic.ko
+deferred-free-helper.ko
 qcom_dma_heaps.ko
 sg.ko
 spmi-pmic-arb.ko
@@ -132,6 +134,7 @@ msm_gpi.ko
 qcom_cpuss_sleep_stats.ko
 qcom_cpuss_sleep_stats_v4.ko
 pcie-pdc.ko
+qcom_pdr_msg.ko
 pdr_interface.ko
 qmi_helpers.ko
 heap_mem_ext_v01.ko
@@ -318,6 +321,8 @@ snd-soc-hdmi-codec.ko
 qrtr-smd.ko
 qrtr-tun.ko
 qrtr-mhi.ko
+smmu_proxy_dlkm.ko
+hdcp_qseecom_dlkm.ko
 msm_drm.ko
 msm_ext_display.ko
 sync_fence.ko
