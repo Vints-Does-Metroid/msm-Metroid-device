@@ -232,4 +232,7 @@
     <dimen name="status_bar_height_default">162.0px</dimen>
     <dimen name="status_bar_height_landscape">36.0dp</dimen>
     <dimen name="status_bar_height_portrait">162.0px</dimen>
+
+    <!-- Whether to use Richtap vibration -->
+    <bool name="config_usesRichtapVibration">true</bool>
 </resources>
