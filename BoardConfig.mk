@@ -148,6 +148,8 @@ BOARD_USES_FULL_RECOVERY_IMAGE := true
 BOARD_USES_RECOVERY_AS_BOOT :=
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/fstab.default
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
+# The panel needs the display code of Qualcomm
+$(call soong_config_set_bool,recovery,target_recovery_uses_qti_drm,true)
 
 # SEPolicy, the device boots with the vendor policy inside the stock vendor image.
 # The Qualcomm vendor rules below only end up in recovery.
