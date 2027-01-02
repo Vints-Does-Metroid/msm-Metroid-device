@@ -175,10 +175,9 @@ BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
 BOARD_MOVE_GSI_AVB_KEYS_TO_VENDOR_BOOT := true
 
-BOARD_AVB_BOOT_KEY_PATH := external/avb/test/data/testkey_rsa4096.pem
-BOARD_AVB_BOOT_ALGORITHM := SHA256_RSA4096
-BOARD_AVB_BOOT_ROLLBACK_INDEX := 0
-BOARD_AVB_BOOT_ROLLBACK_INDEX_LOCATION := 3
+# boot is not chained: with verification off the bootloader reads only vbmeta, and
+# refuses the slot without the OS version and patch level of boot in it
+BOOT_SECURITY_PATCH := 2026-06-05
 
 BOARD_AVB_RECOVERY_KEY_PATH := external/avb/test/data/testkey_rsa4096.pem
 BOARD_AVB_RECOVERY_ALGORITHM := SHA256_RSA4096
