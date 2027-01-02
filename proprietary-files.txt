@@ -1,5 +1,9 @@
 # All files are from Nothing OS 5.0, Metroid 2611271550. vendor and odm come as whole stock images.
 
+# Camera
+system_ext/etc/permissions/privapp-permissions-NTCamera.xml
+system_ext/priv-app/NTCamera/NTCamera.apk
+
 # DPM
 system_ext/bin/dpmd
 system_ext/bin/tcmd
