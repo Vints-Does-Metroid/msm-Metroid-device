@@ -54,3 +54,8 @@ ro.com.android.dataroaming=false
 ro.com.android.prov_mobiledata=true
 ro.support_one_handed_mode=true
 traced.relay_producer_port=vsock://-1:2010
+
+# Build of Nothing OS 5.0, what apps and Google Play services see
+ro.build.description=qssi_64-user 17 CQ2A.260522.002-CP2A.260605.016 2611271550 release-keys
+ro.build.fingerprint=Nothing/MetroidEEA/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys
+ro.product.name=MetroidEEA

@@ -21,11 +21,3 @@ PRODUCT_BRAND := Nothing
 PRODUCT_MODEL := A024
 
 PRODUCT_GMS_CLIENTID_BASE := android-nothing
-
-PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi_64-user 17 CQ2A.260522.002-CP2A.260605.016 2611271550 release-keys" \
-    BuildFingerprint=Nothing/Metroid/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys \
-    DeviceName=Metroid \
-    DeviceProduct=Metroid \
-    SystemDevice=Metroid \
-    SystemName=Metroid
