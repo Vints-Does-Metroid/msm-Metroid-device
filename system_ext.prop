@@ -103,7 +103,6 @@ persist.vendor.overlay.izat.optin=rro
 qemu.hw.mainkeys=0
 ro.allow.mock.location=0
 ro.charger.enable_suspend=1
-ro.config.isolated_compilation_enabled=true
 ro.cp_system_other_odex=1
 ro.dalvik.vm.native.bridge=0
 ro.kernel.qemu.gles=0

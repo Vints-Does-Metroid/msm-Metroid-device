@@ -36,6 +36,10 @@ PRODUCT_COPY_FILES += \
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
+# Audio, without it audioserver waits forever for the extension system_ext.prop enables
+PRODUCT_PACKAGES += \
+    libaudiohalvendorextn
+
 PRODUCT_PACKAGES += \
     FrameworksResMetroid \
     SystemUIResMetroid \
