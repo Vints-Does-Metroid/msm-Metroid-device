@@ -57,6 +57,9 @@ traced.relay_producer_port=vsock://-1:2010
 
 # Build of Nothing OS 5.0, what apps and Google Play services see
 ro.build.description=qssi_64-user 17 CQ2A.260522.002-CP2A.260605.016 2611271550 release-keys
-ro.build.fingerprint=Nothing/MetroidEEA/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys
-ro.product.name=MetroidEEA
+ro.build.fingerprint=Nothing/Metroid/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys
 ro.build.tags=release-keys
+ro.product.name=Metroid
+
+# The regions have their own, the global model keeps the above
+import /product/etc/build_${ro.boot.hardware.sku}.prop

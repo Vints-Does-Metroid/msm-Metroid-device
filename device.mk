@@ -43,6 +43,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/audio,$(TARGET_COPY_OUT_VENDOR)/etc/audio)
 
+# Name and fingerprint of each region
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*.prop,$(LOCAL_PATH)/sku,$(TARGET_COPY_OUT_PRODUCT)/etc)
+
 PRODUCT_PACKAGES += \
     FrameworksResMetroid \
     FrameworksResMetroidIND \
