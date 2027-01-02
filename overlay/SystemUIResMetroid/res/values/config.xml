@@ -4,5 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Micrometres per pixel, the size of the fingerprint icon is worked out from it -->
+    <item name="pixel_pitch" format="float" type="dimen">50</item>
     <dimen name="physical_power_button_center_screen_location_y">1160.0px</dimen>
 </resources>
