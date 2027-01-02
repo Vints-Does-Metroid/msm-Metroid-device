@@ -1,0 +1,49 @@
+# What "fastboot update" does. Firmware is last and goes through fastbootd, as the
+# bootloader protects it. vbmeta_system stands behind "reboot fastboot" on purpose:
+# without it fastboot skips fastbootd and writes super from the bootloader.
+version 1
+flash boot
+flash init_boot
+flash dtbo
+flash recovery
+flash vendor_boot
+flash --apply-vbmeta vbmeta
+flash vbmeta_vendor
+reboot fastboot
+flash vbmeta_system
+update-super
+flash odm
+flash product
+flash system
+flash system_dlkm
+flash system_ext
+flash vendor
+flash vendor_dlkm
+flash abl
+flash aop
+flash aop_config
+flash bluetooth
+flash cpucp
+flash cpucp_dtb
+flash devcfg
+flash dsp
+flash featenabler
+flash hyp
+flash imagefv
+flash keymaster
+flash modem
+flash multiimgoem
+flash multiimgqti
+flash pvmfw
+flash qupfw
+flash shrm
+flash soccp_dcd
+flash soccp_debug
+flash tz
+flash uefi
+flash uefisecapp
+flash xbl
+flash xbl_config
+flash xbl_ramdump
+if-wipe erase userdata
+if-wipe erase metadata

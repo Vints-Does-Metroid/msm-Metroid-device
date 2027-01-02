@@ -7,7 +7,7 @@ DEVICE_PATH := device/nothing/Metroid
 KERNEL_PATH := device/nothing/Metroid-kernel
 STOCK_PATH := vendor/nothing/Metroid/images
 
-# A/B, same split as stock: the radio firmware stays as installed
+# A/B, the firmware is added by vendor/nothing/Metroid
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS := \
     boot \
@@ -67,6 +67,14 @@ BOARD_KERNEL_CMDLINE := \
     android_arch_task_struct_size=512 \
     bootconfig
 
+ifeq ($(PRODUCT_BUILD_VENDOR_BOOT_IMAGE),false)
+# Kernel, device tree and modules of stock, unchanged
+BOARD_PREBUILT_BOOTIMAGE := $(STOCK_PATH)/boot.img
+BOARD_PREBUILT_DTBOIMAGE := $(STOCK_PATH)/dtbo.img
+BOARD_PREBUILT_SYSTEM_DLKMIMAGE := $(STOCK_PATH)/system_dlkm.img
+BOARD_PREBUILT_VENDOR_BOOTIMAGE := $(STOCK_PATH)/vendor_boot.img
+BOARD_PREBUILT_VENDOR_DLKMIMAGE := $(STOCK_PATH)/vendor_dlkm.img
+else
 # Kernel, built from github.com/Vints-Does-Metroid/msm-Metroid-kernel
 TARGET_NO_KERNEL_OVERRIDE := true
 BOARD_KERNEL_IMAGE_NAME := Image
@@ -88,6 +96,7 @@ BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(DEVICE_PATH)/modules/modules.blo
 BOARD_SYSTEM_KERNEL_MODULES := $(call metroid-prebuilt,system_dlkm,$(call metroid-modules,modules.system_dlkm))
 # Stock does not load anything from system_dlkm by itself
 BOARD_SYSTEM_KERNEL_MODULES_LOAD :=
+endif
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 131072
@@ -119,6 +128,7 @@ BOARD_VENDOR_DLKMIMAGE_FILE_SYSTEM_TYPE := erofs
 BOARD_EROFS_COMPRESSOR := lz4
 
 BOARD_USES_METADATA_PARTITION := true
+TARGET_BOARD_FASTBOOT_INFO_FILE := $(DEVICE_PATH)/fastboot-info.txt
 BOARD_USES_SYSTEM_DLKMIMAGE := true
 BOARD_USES_VENDOR_DLKMIMAGE := true
 TARGET_COPY_OUT_ODM := odm

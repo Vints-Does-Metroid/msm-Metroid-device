@@ -44,8 +44,15 @@ PRODUCT_PACKAGES += \
 # Garbage collector, same as stock
 PRODUCT_ENABLE_UFFD_GC := true
 
-# Partitions
-PRODUCT_BUILD_SUPER_PARTITION := false
+# Partitions, super_empty.img gives fastboot a fresh layout
+PRODUCT_BUILD_SUPER_PARTITION := true
+
+# The kernel of stock, set METROID_KERNEL=halftone for our own
+ifneq ($(METROID_KERNEL),halftone)
+PRODUCT_BUILD_SYSTEM_DLKM_IMAGE := false
+PRODUCT_BUILD_VENDOR_BOOT_IMAGE := false
+PRODUCT_BUILD_VENDOR_DLKM_IMAGE := false
+endif
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # Qualcomm system services built from source
