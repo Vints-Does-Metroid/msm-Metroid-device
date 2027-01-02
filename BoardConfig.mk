@@ -155,6 +155,9 @@ TARGET_USES_PREBUILT_VENDOR_SEPOLICY := true
 include device/qcom/sepolicy_vndr/sm8750/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
+# Halftone OS, not there in other ROMs
+-include vendor/halftone/config/BoardConfig.mk
+
 # Verified Boot, chained like stock
 BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
