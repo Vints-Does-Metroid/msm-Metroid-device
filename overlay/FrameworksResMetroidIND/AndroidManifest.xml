@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- The model for India has a larger battery -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="android.overlay.metroid.ind">
+    <overlay android:targetPackage="android"
+             android:isStatic="true"
+             android:priority="400"
+             android:requiredSystemPropertyName="ro.boot.hardware.sku"
+             android:requiredSystemPropertyValue="IND" />
+</manifest>
