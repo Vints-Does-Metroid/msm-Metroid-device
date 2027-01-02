@@ -5,4 +5,19 @@
 -->
 <resources>
     <bool name="hac_enabled">true</bool>
+
+    <!-- Nothing's IMS service, without it there is no VoLTE, VoWiFi and SMS over IMS -->
+    <string name="config_ims_mmtel_package" translatable="false">org.codeaurora.ims</string>
+
+    <string name="config_gba_package" translatable="false">com.qualcomm.qti.uimGbaApp</string>
+
+    <!-- The audio HAL mutes the microphone of a call, not the modem -->
+    <bool name="send_mic_mute_to_AudioManager">true</bool>
+
+    <bool name="config_support_rtt">true</bool>
+    <bool name="config_support_simless_emergency_rtt">true</bool>
+    <bool name="csp_enabled">true</bool>
+    <bool name="dtmf_type_enabled">true</bool>
+    <bool name="show_call_connected_indicator_preference">true</bool>
+    <bool name="world_phone">true</bool>
 </resources>
