@@ -46,6 +46,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     FrameworksResMetroid \
     FrameworksResMetroidIND \
+    SettingsResMetroid \
     SystemUIResMetroid \
     TelephonyResMetroid
 

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Afnaan Shifau
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- On top of About phone -->
+    <string name="config_about_phone_name" translatable="false">Nothing\nPhone (3)</string>
+    <string name="config_about_phone_processor" translatable="false">Qualcomm® Snapdragon 8s Gen 4</string>
+    <string name="config_about_phone_camera" translatable="false">50 + 50 + 50 MP\nFront 50 MP</string>
+</resources>
