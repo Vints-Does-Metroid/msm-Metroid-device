@@ -110,7 +110,3 @@ PRODUCT_BOOT_JARS += \
 
 # Proprietary files, vendor and odm are the stock images
 $(call inherit-product, vendor/nothing/Metroid/Metroid-vendor.mk)
-
-# Touch
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/keylayout/fts_ts.kl:$(TARGET_COPY_OUT_PRODUCT)/usr/keylayout/fts_ts.kl
